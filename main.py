@@ -39,8 +39,7 @@ while should_continue:
 
     # Restart logic
     while True:
-        restart = input(
-            "Type 'yes' or 'y' to go again. Otherwise type 'no' or 'n':\n").lower()
+        restart = input("Type 'yes' or 'y' to go again. Otherwise type 'no' or 'n':\n").lower()
 
         if restart in ['yes', 'y']:
             break  # exit inner loop and restart program
